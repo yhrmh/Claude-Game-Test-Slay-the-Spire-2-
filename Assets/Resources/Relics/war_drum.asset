@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d04eaa9d699804846b2d66fce5561626, type: 3}
+  m_Name: war_drum
+  m_EditorClassIdentifier: 
+  RelicId: war_drum
+  RelicName: "\u6218\u9F13"
+  Description: "\u6BCF\u6253\u51FA\u4E00\u5F20\u653B\u51FB\u724C\uFF0C\u83B7\u5F97
+    1 \u5C42\u529B\u91CF\u3002"
+  Icon: {fileID: 0}
+  Rarity: 1

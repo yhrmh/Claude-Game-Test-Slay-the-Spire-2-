@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://cfch8bhnyutna"
+path="res://.godot/imported/egglayer.skel-b14ef2d6e9fc3368a4b63ada2418a2cc.spskel"
+
+[deps]
+
+source_file="res://animations/monsters/egg_layer/egglayer.skel"
+dest_files=["res://.godot/imported/egglayer.skel-b14ef2d6e9fc3368a4b63ada2418a2cc.spskel"]
+
+[params]
+

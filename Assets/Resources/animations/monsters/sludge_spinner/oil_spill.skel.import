@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://c61s2kij76vw5"
+path="res://.godot/imported/oil_spill.skel-ca2df8ddc2e5904797966f5281f41cc9.spskel"
+
+[deps]
+
+source_file="res://animations/monsters/sludge_spinner/oil_spill.skel"
+dest_files=["res://.godot/imported/oil_spill.skel-ca2df8ddc2e5904797966f5281f41cc9.spskel"]
+
+[params]
+

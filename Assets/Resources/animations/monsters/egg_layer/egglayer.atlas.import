@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://d3wkd1baimwie"
+path="res://.godot/imported/egglayer.atlas-edd7b9cde9f1fe5652ea0474273ac50d.spatlas"
+
+[deps]
+
+source_file="res://animations/monsters/egg_layer/egglayer.atlas"
+dest_files=["res://.godot/imported/egglayer.atlas-edd7b9cde9f1fe5652ea0474273ac50d.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

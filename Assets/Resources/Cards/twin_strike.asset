@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a92c01aa525c7f4abac7081ba297869, type: 3}
+  m_Name: twin_strike
+  m_EditorClassIdentifier: 
+  CardId: twin_strike
+  CardName: "\u53CC\u51FB"
+  Description: 
+  Cost: 1
+  Type: 0
+  Rarity: 1
+  TargetType: 0
+  Artwork: {fileID: 21300000, guid: b2cf90556faa5174190ebfbc27744c87, type: 3}
+  Effects:
+  - EffectType: 0
+    Value: 5
+    BuffId: 0
+    BuffStacks: 0
+    Times: 2
+  IsExhaust: 0
+  IsEthereal: 0
+  IsInnate: 0
+  UpgradedVersion: {fileID: 0}

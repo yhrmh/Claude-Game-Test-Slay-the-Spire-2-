@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://cei1qhhpew1bk"
+path="res://.godot/imported/infested_boss.atlas-a4215c18ac0e6b9c5839db38f8d0a55d.spatlas"
+
+[deps]
+
+source_file="res://animations/monsters/kaiser_crab/infested_boss.atlas"
+dest_files=["res://.godot/imported/infested_boss.atlas-a4215c18ac0e6b9c5839db38f8d0a55d.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

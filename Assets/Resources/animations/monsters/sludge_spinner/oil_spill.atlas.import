@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://cms7m2po1jkih"
+path="res://.godot/imported/oil_spill.atlas-d5b8d7fc82ea083ffb4fd3fc1fa6002a.spatlas"
+
+[deps]
+
+source_file="res://animations/monsters/sludge_spinner/oil_spill.atlas"
+dest_files=["res://.godot/imported/oil_spill.atlas-d5b8d7fc82ea083ffb4fd3fc1fa6002a.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

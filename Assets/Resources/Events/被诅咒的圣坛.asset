@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f0bf8f6509b419408257a655e56cad4, type: 3}
+  m_Name: "\u88AB\u8BC5\u5492\u7684\u5723\u575B"
+  m_EditorClassIdentifier: 
+  Title: "\u88AB\u8BC5\u5492\u7684\u5723\u575B"
+  Description: "\u5723\u575B\u4E0A\u71C3\u70E7\u7740\u8BE1\u5F02\u7684\u84DD\u8272\u706B\u7130\uFF0C\u6563\u53D1\u7740\u9B54\u529B\u3002\n\u9760\u8FD1\u5B83\u2026\u2026\u611F\u89C9\u6709\u4EC0\u4E48\u4E1C\u897F\u5728\u6D8C\u5165\u8EAB\u4F53\u3002"
+  Choices:
+  - Text: "\u63A5\u53D7\u795D\u798F\uFF08\u5931\u53BB 15 HP\uFF0C\u83B7\u5F97 2 \u5F20\u968F\u673A\u724C\uFF09"
+    Effect: 5
+    Value: 0
+  - Text: "\u6C72\u53D6\u91D1\u5E01\uFF08\u83B7\u5F97 25 \u91D1\u5E01\uFF0C\u5931\u53BB
+      8 HP\uFF09"
+    Effect: 3
+    Value: 25
+  - Text: "\u8FDC\u79BB\u5B83"
+    Effect: 0
+    Value: 0

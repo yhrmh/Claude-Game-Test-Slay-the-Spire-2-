@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"E:\\\\YooAsset\\\\YooAsset-dev\\\\Assets\\\\Scripts\\\\SlayClone\\\\UI\" -type f -name \"*.cs\" 2>/dev/null | sort)",
+      "Bash(find \"E:/YooAsset/YooAsset-dev/Assets\" -type f \\\\\\( -name \"*Map*\" -o -name \"*Node*\" -o -name \"*Route*\" \\\\\\) 2>/dev/null | grep -v \".git\")",
+      "Bash(find \"E:\\\\YooAsset\\\\YooAsset-dev\\\\Assets\\\\Resources\" -name \"*MapNode*\" -o -name \"*MapView*\" 2>/dev/null | head -20)",
+      "Bash(wc -l /e/YooAsset/YooAsset-dev/Assets/Scripts/SlayClone/**/*.cs 2>/dev/null | tail -1)",
+      "Bash(find \"E:/YooAsset/YooAsset-dev/Assets/Resources/images\" -name \"*.png.import\" -delete && echo \"DONE\")",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/packed/card_portraits/ironclad/\" | grep -v \"beta\" | grep \"\\\\.png$\" | head -40)",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/monsters/\" | grep \"\\\\.png$\"\nls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/packed/character_select/\" | grep \"\\\\.png$\")",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/packed/card_portraits/ironclad/\" | grep \"\\\\.png$\" | grep -E \"\\(strike|defend|bash|anger|cleave|clothesline|iron_wave|pommel|twin_strike|wild_strike|shrug|armaments|flex|bloodletting|true_grit|inflame|metallicize|carnage|dropkick|pummel|shockwave|power_through|second_wind|heavy_blade|bludgeon|barricade\\)\")",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/packed/card_portraits/ironclad/\" | grep \"\\\\.png$\" | grep -E \"\\(carnage|dropkick|pummel|shockwave|flex|heavy_blade|metallicize|wild|cleave|clothesline\\)\"\nls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/packed/card_portraits/colorless/\" | grep \"\\\\.png$\" | grep -E \"\\(cleave|flex|wild\\)\")",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/packed/card_portraits/ironclad/\" | grep \"\\\\.png$\")",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/monsters/\" | grep \"\\\\.png$\")",
+      "Bash(ls \"E:/YooAsset/YooAsset-dev/Assets/Resources/images/relics/\" | grep -iE \"\\(energy|crystal|shield|gold|drum|poison|vial|dagger|ritual|orb|gem|sword|coin|fang|skin\\)\" | grep \"\\\\.png$\" | head -20)"
+    ]
+  }
+}

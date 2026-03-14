@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d04eaa9d699804846b2d66fce5561626, type: 3}
+  m_Name: energy_crystal
+  m_EditorClassIdentifier: 
+  RelicId: energy_crystal
+  RelicName: "\u80FD\u91CF\u6C34\u6676"
+  Description: "\u6218\u6597\u5F00\u59CB\u65F6\uFF0C\u6700\u5927\u80FD\u91CF\u6C38\u4E45
+    +1\u3002"
+  Icon: {fileID: 0}
+  Rarity: 2

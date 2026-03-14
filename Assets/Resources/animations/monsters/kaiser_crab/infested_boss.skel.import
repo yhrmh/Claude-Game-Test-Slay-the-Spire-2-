@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://bddep27s5p042"
+path="res://.godot/imported/infested_boss.skel-4ac09e981a7c578e8606444d9e72b1c1.spskel"
+
+[deps]
+
+source_file="res://animations/monsters/kaiser_crab/infested_boss.skel"
+dest_files=["res://.godot/imported/infested_boss.skel-4ac09e981a7c578e8606444d9e72b1c1.spskel"]
+
+[params]
+

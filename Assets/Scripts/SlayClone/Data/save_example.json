@@ -1,0 +1,32 @@
+{
+  "HasActiveRun": true,
+  "ActiveRun": {
+    "CharacterId": "ironclad",
+    "CurrentHP": 75,
+    "MaxHP": 80,
+    "Gold": 120,
+    "Floor": 3,
+    "Seed": 42,
+    "Deck": [
+      { "CardId": "strike",       "IsUpgraded": false },
+      { "CardId": "strike",       "IsUpgraded": false },
+      { "CardId": "strike",       "IsUpgraded": true  },
+      { "CardId": "defend",       "IsUpgraded": false },
+      { "CardId": "defend",       "IsUpgraded": false },
+      { "CardId": "bash",         "IsUpgraded": false },
+      { "CardId": "anger",        "IsUpgraded": false },
+      { "CardId": "heavy_blade",  "IsUpgraded": false },
+      { "CardId": "shrug_it_off", "IsUpgraded": true  }
+    ],
+    "RelicIds": ["burning_blood", "akabeko"],
+    "CompletedNodeIds": ["node_0_0", "node_1_2", "node_2_1"],
+    "CurrentNodeId": "node_3_0"
+  },
+  "Global": {
+    "TotalRuns": 5,
+    "TotalVictories": 1,
+    "UnlockedCardIds": ["strike", "defend", "bash", "anger", "heavy_blade", "shrug_it_off"],
+    "UnlockedRelicIds": ["burning_blood"]
+  },
+  "SaveVersion": "1.0"
+}

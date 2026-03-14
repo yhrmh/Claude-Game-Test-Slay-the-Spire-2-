@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://btw2iewqg24gk"
+path="res://.godot/imported/eggbaby.skel-801354be9144b248e8d46faf19073c30.spskel"
+
+[deps]
+
+source_file="res://animations/monsters/tough_egg/eggbaby.skel"
+dest_files=["res://.godot/imported/eggbaby.skel-801354be9144b248e8d46faf19073c30.spskel"]
+
+[params]
+
